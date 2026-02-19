@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# 
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "graftcode-hello-world", "graftcode-hello-world\graftcode-hello-world.csproj", "{BA13AB34-B402-4D2E-97DD-A0B148840266}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HelloClient", "HelloClient\HelloClient.csproj", "{4F89733F-D063-4D2E-A8A7-09A764FACCED}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BA13AB34-B402-4D2E-97DD-A0B148840266}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BA13AB34-B402-4D2E-97DD-A0B148840266}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BA13AB34-B402-4D2E-97DD-A0B148840266}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BA13AB34-B402-4D2E-97DD-A0B148840266}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4F89733F-D063-4D2E-A8A7-09A764FACCED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4F89733F-D063-4D2E-A8A7-09A764FACCED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4F89733F-D063-4D2E-A8A7-09A764FACCED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4F89733F-D063-4D2E-A8A7-09A764FACCED}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
